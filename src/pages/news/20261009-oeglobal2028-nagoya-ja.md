@@ -15,7 +15,7 @@ tags:
 
 ![OEGlobal Conference 2028 名古屋開催決定](./20261009-OEGlobal2028_Nagoya_Announcement.jpg)
 
-## OE Global Conference 2028、名古屋開催が決定
+<!-- ## OE Global Conference 2028、名古屋開催が決定 -->
 
 [OEGlobal Conference 2028、名古屋開催が決定！ — Open Education Japan](https://oejapan.org/news/20261021-Open-Education-Global-Conference-will-be-held-in-Nagoya-Japan/)
 

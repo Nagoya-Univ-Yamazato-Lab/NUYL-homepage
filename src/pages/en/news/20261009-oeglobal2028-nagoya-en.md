@@ -15,7 +15,7 @@ tags:
 
 ![OE Global Conference 2028 Comes to Nagoya](../../news/20261009-OEGlobal2028_Nagoya_Announcement.jpg)
 
-## OE Global Conference 2028 Comes to Nagoya
+<!-- ## OE Global Conference 2028 Comes to Nagoya -->
 
 [Open Education Global Conference 2028、名古屋開催が決定！ — Open Education Japan](https://oejapan.org/news/20261021-Open-Education-Global-Conference-will-be-held-in-Nagoya-Japan/)
 
