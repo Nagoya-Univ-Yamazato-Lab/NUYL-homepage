@@ -273,8 +273,6 @@ const IndexPageTemplateEN = ({ data }) => (
                       <br />
                       &nbsp; &nbsp;SAKAI Masaru
                       <br />
-                      &nbsp; &nbsp;SAWADA Aoi
-                      <br />
                       &nbsp; &nbsp;SOGA Ryota
                       <br />
                       &nbsp; &nbsp;FUJISAWA Moyu

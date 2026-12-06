@@ -13,6 +13,7 @@ tags:
 ---
 
 <!-- ![Elected OEGlobal Board President](./20260921-OEGlobal-President.jpg) -->
+Updated: Dec 6, 2026
 
 ## Elected OEGlobal Board President
 
