@@ -72,7 +72,7 @@ const Navbar = class extends React.Component {
                   <Link className="navbar-item" to="/news/" title="News">
                     ニュース
                   </Link>
-                  <Link className="navbar-item" to="/research/" title="Reseach">
+                  <Link className="navbar-item" to="/research/" title="Research">
                     研究
                   </Link>
                   <Link
