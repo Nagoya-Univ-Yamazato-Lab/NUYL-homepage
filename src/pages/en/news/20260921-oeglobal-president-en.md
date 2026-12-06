@@ -28,7 +28,7 @@ Outgoing Board President Perrine de Coëtlogon (University of Lille) announced t
 >
 > — Perrine de Coëtlogon
 
-As Chair, I plan to focus on:
+As President, I plan to focus on:
 
 - Strengthening the organization's long-term sustainability and governance
 - Creating pathways for students to take an active, direct role in the open education movement

@@ -6,7 +6,7 @@ description: On the final day of OEGlobal Conference 2026 (MIT), October 9, 2026
 featuredpost: true
 featuredimage: ../../news/20261009-OEGlobal2028_Nagoya_Announcement.jpg
 tags:
-  - Takaya Yamazato
+  - OEGlobal Conference 2028
   - Open Education Global
   - OEGlobal
   - Open Education Japan
