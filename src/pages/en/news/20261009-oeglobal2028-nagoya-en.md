@@ -2,7 +2,7 @@
 templateKey: blog-post-en
 title: OE Global Conference 2028 Comes to Nagoya
 date: 2026-10-9T00:00:00.000Z
-description: On the final day of OEGlobal 2026 (MIT), October 9, 2026, Nagoya, Japan was confirmed as the host of the OE Global Conference 2028 — the first time the conference will be held in Japan.
+description: On the final day of OEGlobal Conference 2026 (MIT), October 9, 2026, Nagoya, Japan was confirmed as the host of the OE Global Conference 2028 — the first time the conference will be held in Japan.
 featuredpost: true
 featuredimage: ../../news/20261009-OEGlobal2028_Nagoya_Announcement.jpg
 tags:

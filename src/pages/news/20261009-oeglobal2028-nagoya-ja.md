@@ -1,27 +1,27 @@
 ---
 templateKey: blog-post
-title: Open Education Global Conference 2028、名古屋開催が決定しました
+title: OEGlobal Conference Conference 2028、名古屋開催が決定しました
 date: 2026-10-9T00:00:00.000Z
 description: OEGlobal Conference 2026（米国マサチューセッツ工科大学／MIT）の最終日、2026年10月9日に、Open Education Global Conference 2028（OEGlobal 2028）が愛知県名古屋市の名古屋国際会議場で開催されることが正式発表されました。
 featuredpost: true
 featuredimage: ./20261009-OEGlobal2028_Nagoya_Announcement.jpg
 tags:
-  - Open Education Global Conference 2028
+  - OEGlobal Conference 2028
   - Open Education Global
   - OEGlobal
   - Open Education Japan
   - 名古屋
 ---
 
-![Open Education Global Conference 2028 名古屋開催決定](./20261009-OEGlobal2028_Nagoya_Announcement.jpg)
+![OEGlobal Conference 2028 名古屋開催決定](./20261009-OEGlobal2028_Nagoya_Announcement.jpg)
 
 ## OE Global Conference 2028、名古屋開催が決定
 
-[Open Education Global Conference 2028、名古屋開催が決定！ — Open Education Japan](https://oejapan.org/news/20261021-Open-Education-Global-Conference-will-be-held-in-Nagoya-Japan/)
+[OEGlobal Conference 2028、名古屋開催が決定！ — Open Education Japan](https://oejapan.org/news/20261021-Open-Education-Global-Conference-will-be-held-in-Nagoya-Japan/)
 
 オープン教育を推進する国際組織 Open Education Global（OEGlobal）が毎年開催する国際会議「OE Global Conference」の2028年大会が、日本・愛知県名古屋市で開催されることが正式に決定しました。OE Global Conferenceが日本で開催されるのは今回が初めてです。
 
-この決定は、2026年10月7日から9日まで米国マサチューセッツ工科大学（MIT）で開催された Open Education Global Conference 2026 の最終日、10月9日に行われた次回以降の大会に関するアナウンスメントのなかで正式に発表されました。OEGlobal理事会長として、登壇してご報告いたしました。
+この決定は、2026年10月7日から9日まで米国マサチューセッツ工科大学（MIT）で開催された OEGlobal Conference 2026 の最終日、10月9日に行われた次回以降の大会に関するアナウンスメントのなかで正式に発表されました。OEGlobal理事会長として、登壇してご報告いたしました。
 
 > On the final day of OEGlobal 2026, Takaya Yamazato, OEGlobal Board President, announced that the OEGlobal 2028 Conference will be held in person at the Nagoya Conference Centre, Nagoya, Japan, on 22-24 November 2028.
 >
