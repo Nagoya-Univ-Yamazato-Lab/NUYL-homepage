@@ -95,7 +95,7 @@ const Footer = class extends React.Component {
                     <li>
                       <Link
                         className="navbar-item"
-                        to="/awards/"
+                        to="/research/awards/"
                         title="Awards"
                       >
                         <FaAward />
